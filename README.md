@@ -201,5 +201,3 @@ Embebidos de la Universidad de las Américas Puebla, con el
 propósito de explorar soluciones de procesamiento digital
 y localización acústica mediante dispositivos FPGA.
 
-<img width="1244" height="1793" alt="imagen" src="https://github.com/user-attachments/assets/36bb1fc5-580f-4a61-a391-8c274886e6b9" />
-
